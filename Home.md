@@ -28,7 +28,7 @@ Welcome to the data transformation pipeline documentation for the AMC Human Reso
 
 **[Step 3: Data Loading](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Loading)**
 
-**[Developer's Notes]()**
+**[Developer's Notes](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Developers-Notes)**
 
 * [Work State Resolution](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Work-State-Resolution)
 * [Plant Data Curation](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Plant-Data-Curation)
