@@ -21,5 +21,5 @@
 
 **[Developer's Notes](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Developers-Notes)**
 
-* [Work State Resolution](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/WorkStateResolution)
-* [Plant Data Curation](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/PlantDataCuration)
+* [Work State Resolution](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Work-State-Resolution)
+* [Plant Data Curation](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Plant-Data-Curation)
