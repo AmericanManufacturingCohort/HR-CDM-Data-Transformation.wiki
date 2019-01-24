@@ -7,7 +7,7 @@
 [SITE_EVENT](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/SITE_EVENT)<br>
 [SITE_HISTORY](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/SITE_HISTORY)
 
-A number of assumptions were made for deciding these mappings:
+A number of considerations were made when deciding the data mappings:
 
 * The unique employee number (`eessno`) is not used to connect the data between the HR-CDM tables, but instead the newly generated `employee_id` or `person_id` is used as the primary key to make the interconnection.
 * The variables `person_id` and `employee_id` are in parallel, meaning, both are sharing the same unique identifier that can refer to the same subject human (either as a person or an employee).
