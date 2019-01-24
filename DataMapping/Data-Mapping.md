@@ -1,10 +1,10 @@
-[PERSON](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/PERSON)
-[EMPLOYEE](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/EMPLOYEE)
-[HR_EVENT](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/HR_EVENT)
-[EMPLOYMENT_RECORD](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/EMPLOYMENT_RECORD)
-[WORK_SITE](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/WORK_SITE)
-[LOCATION](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/LOCATION)
-[SITE_EVENT](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/SITE_EVENT)
+[PERSON](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/PERSON)<br>
+[EMPLOYEE](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/EMPLOYEE)<br>
+[HR_EVENT](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/HR_EVENT)<br>
+[EMPLOYMENT_RECORD](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/EMPLOYMENT_RECORD)<br>
+[WORK_SITE](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/WORK_SITE)<br>
+[LOCATION](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/LOCATION)<br>
+[SITE_EVENT](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/SITE_EVENT)<br>
 [SITE_HISTORY](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/SITE_HISTORY)
 
 A number of assumptions were made for deciding these mappings:
