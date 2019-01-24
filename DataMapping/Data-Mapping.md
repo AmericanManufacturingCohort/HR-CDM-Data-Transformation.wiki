@@ -17,6 +17,7 @@ A number of considerations were made when deciding the data mappings:
 * Records in the LOCATION table define the physical location or address information of work sites.
 * Records in the WORK_SITE table map a physical location to a name that corresponds to a certain function (e.g., factory, warehouse, headquarter).
 * Each row in the SITE_HISTORY table depicts a snapshot of a work site (e.g., name, ownership, function, etc.) in a given time. The work site event that causes the update in the site history is documented through a reference to the SITE_EVENT table.
+* Currently, there are no designated vocabularies, domains or classes that can represent an HR event, employment status, and employment type.
 
 We used these data mappings above to create [data transformation scripts](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/tree/master/Data%20Mapping) written in the [R language](https://www.r-project.org/) and produce a collection of CSV files as the output.
 
