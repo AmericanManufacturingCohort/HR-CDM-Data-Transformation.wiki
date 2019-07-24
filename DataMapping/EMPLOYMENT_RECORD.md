@@ -1,6 +1,6 @@
 [EMPLOYMENT_RECORD Table Schema](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/EMPLOYMENT_RECORD)
 
-The table below presents the data mappings for the EMPLOYMENT_RECORD table where the source variables refer to the column names in the [combined data set](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Harmonization).
+The table below presents the data mappings for the EMPLOYMENT_RECORD table where the source variables refer to the column names in the [base data set](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Selection).
 
 EMPLOYMENT_RECORD Variable|Source Variable|Note
 :--------|:--------|:--------
