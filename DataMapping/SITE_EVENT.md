@@ -1,6 +1,6 @@
 [SITE_EVENT Table Schema](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/SITE_EVENT)
 
-The table below presents the data mappings for the SITE_EVENT table where the source variables refer to the column names in the [combined data set](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Harmonization).
+The table below presents the data mappings for the SITE_EVENT table where the source variables refer to the column names in the [base data set](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Selection).
 
 SITE_EVENT Variable|Source Variable|Note
 :--------|:--------|:--------
