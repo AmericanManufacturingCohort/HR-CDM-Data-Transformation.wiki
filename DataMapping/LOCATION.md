@@ -1,6 +1,6 @@
 [LOCATION Table Schema](https://github.com/AmericanManufacturingCohort/HR-CDM-Specification/wiki/LOCATION)
 
-The table below presents the data mappings for the LOCATION table where the source variables refer to the column names in the [combined data set](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Harmonization).
+The table below presents the data mappings for the LOCATION table where the source variables refer to the column names in the [base data set](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Selection).
 
 LOCATION Variable|Source Variable|Note
 :--------|:--------|:--------
