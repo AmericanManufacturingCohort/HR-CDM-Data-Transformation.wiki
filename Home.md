@@ -13,7 +13,7 @@ Welcome to the data transformation pipeline documentation for the AMC Human Reso
 
 **[Overview](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Overview)**
 
-**[Step 1: Data Harmonization](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Harmonization)**
+**[Step 1: Data Selection](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Selection)**
 
 **[Step 2: Data Mapping](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Mapping)**
 

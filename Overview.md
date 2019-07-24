@@ -1,8 +1,8 @@
-The image below illustrates the 3 steps to perform the data transformation: 1) Data Harmonization, 2) Data Mapping, and 3) Data Loading
+The image below illustrates the 3 steps to perform the data transformation: 1) Data Selection, 2) Data Mapping, and 3) Data Loading
 
-!["HR-CDM Tranformation Pipeline: Data Harmonization -> Data Mapping -> Data Loading"](_Images/data-transformation-pipeline.png)
+!["HR-CDM Tranformation Pipeline: Data Selection -> Data Mapping -> Data Loading"](_Images/data-transformation-pipeline.png)
 
-**[Step 1: Data Harmonization](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Harmonization)**
+**[Step 1: Data Selection](https://github.com/AmericanManufacturingCohort/HR-CDM-Data-Transformation/wiki/Data-Selection)**
 
 _We merged two data sources in the AMC-HR data collection into a single "combined" data set._
 
